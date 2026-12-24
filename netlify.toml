@@ -52,6 +52,8 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://violetmedia.org https://www.violetmedia.org"
+    Permissions-Policy = "camera=(), geolocation=(), microphone=(self)"
 
 [[redirects]]
   from = "/api/chat"
